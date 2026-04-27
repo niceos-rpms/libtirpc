@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "libtirpc-1.3.6.tar.bz2",
+      "gost12": "f8359a92cc7ce61f3a7a0184c369dadd38a3c7d91496f06d0b5077a0ee9142ef",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libtirpc-1.3.6.tar.bz2",
+      "remote_url": "http://downloads.sourceforge.net/libtirpc/libtirpc-1.3.6.tar.bz2",
+      "sha256": "bbd26a8f0df5690a62a47f6aa30f797f3ef8d02560d1bc449a83066b5a1d3508",
+      "size": 566384,
+      "token": "http://downloads.sourceforge.net/libtirpc/libtirpc-1.3.6.tar.bz2",
+      "wanted": "libtirpc-1.3.6.tar.bz2"
+    },
+    {
+      "dst_name": "libtirpc.1.3.7-rc3.patch",
+      "gost12": "4bc3508973ccffbde2cbc00ff73fd915b12eefe184e330553eae9b01a610fa96",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "libtirpc.1.3.7-rc3.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libtirpc/raw/rawhide/f/libtirpc.1.3.7-rc3.patch",
+      "sha256": "9197d50bee411956fb6b099a6a54d5f0d1d6674f219f7de4ef3760644162b86b",
+      "size": 3902,
+      "token": "https://src.fedoraproject.org/rpms/libtirpc/raw/rawhide/f/libtirpc.1.3.7-rc3.patch",
+      "wanted": "libtirpc.1.3.7-rc3.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libtirpc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.3.6-1",
+    "name": "libtirpc",
+    "release": "1",
+    "version": "1.3.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libtirpc.spec",
+    "gost12": "6526bb502658d40166eb446d869714932b063a2cc0608997c802d21f92bc4ca3",
+    "preprocessed_sha256": "2c27ae4e036f5c2cac586e6152ed7dbe0c46a22cae1f4cfbc139b94fc4470721",
+    "sha256": "11408ec3e1c42876825a98ae86058c5410e3b843a131fec3e55128c526760fd5"
+  }
+}
